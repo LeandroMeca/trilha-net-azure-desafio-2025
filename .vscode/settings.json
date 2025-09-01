@@ -1,0 +1,5 @@
+{
+    "appService.preDeployTask": "publish-release",
+    "appService.deploySubpath": "bin\\Release\\net9.0\\publish",
+    "appService.defaultWebAppToDeploy": "/subscriptions/8e02c0f5-24f6-4a7f-9389-b9c056b81942/resourceGroups/desafiodio/providers/Microsoft.Web/sites/controlefuncionario"
+}
